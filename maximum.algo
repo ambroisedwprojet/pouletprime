@@ -1,0 +1,23 @@
+ALGORITHME Maximum
+// Renvoie la plus grande valeur d'un tableau d'entiers non vide.
+
+VARIABLES
+    T : tableau[1..N] d'entiers
+    N, i, max : entiers
+
+DEBUT
+    ECRIRE "Nombre de valeurs ?"
+    LIRE N
+    POUR i DE 1 A N FAIRE
+        LIRE T[i]
+    FINPOUR
+
+    max <- T[1]
+    POUR i DE 2 A N FAIRE
+        SI T[i] > max ALORS
+            max <- T[i]
+        FINSI
+    FINPOUR
+
+    ECRIRE "Maximum : ", max
+FIN

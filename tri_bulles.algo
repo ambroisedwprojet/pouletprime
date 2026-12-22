@@ -1,0 +1,34 @@
+ALGORITHME TriBulles
+// Trie un tableau d'entiers par ordre croissant (tri à bulles).
+
+VARIABLES
+    T : tableau[1..N] d'entiers
+    N, i, j, tmp : entiers
+    echange : booleen
+
+DEBUT
+    ECRIRE "Nombre de valeurs ?"
+    LIRE N
+    POUR i DE 1 A N FAIRE
+        LIRE T[i]
+    FINPOUR
+
+    i <- N
+    echange <- VRAI
+    TANTQUE echange ET i > 1 FAIRE
+        echange <- FAUX
+        POUR j DE 1 A i - 1 FAIRE
+            SI T[j] > T[j + 1] ALORS
+                tmp <- T[j]
+                T[j] <- T[j + 1]
+                T[j + 1] <- tmp
+                echange <- VRAI
+            FINSI
+        FINPOUR
+        i <- i - 1
+    FINTANTQUE
+
+    POUR i DE 1 A N FAIRE
+        ECRIRE T[i]
+    FINPOUR
+FIN

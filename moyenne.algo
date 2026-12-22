@@ -1,0 +1,23 @@
+ALGORITHME Moyenne
+// Calcule la moyenne de N notes saisies au clavier.
+
+VARIABLES
+    N, i : entiers
+    note, somme, moyenne : reels
+
+DEBUT
+    ECRIRE "Nombre de notes ?"
+    LIRE N
+    somme <- 0
+    POUR i DE 1 A N FAIRE
+        LIRE note
+        somme <- somme + note
+    FINPOUR
+
+    SI N > 0 ALORS
+        moyenne <- somme / N
+        ECRIRE "Moyenne : ", moyenne
+    SINON
+        ECRIRE "Aucune note saisie"
+    FINSI
+FIN
